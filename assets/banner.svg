@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
+  <title id="t">Aon Safdar, PhD Researcher in Computer Vision</title>
+  <desc id="d">Cover banner: Customising ViT tokenizers for medical imaging. Dublin and Thuwal. A patch grid on the right shows an image broken into Vision Transformer tokens.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070a"/>
+      <stop offset="0.55" stop-color="#0a1218"/>
+      <stop offset="1" stop-color="#0b2428"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.48" r="0.46">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)"/>
+  <rect width="1280" height="340" fill="url(#glow)"/>
+
+  <g class="sans">
+    <text x="72" y="92" fill="#5EEAD4" font-size="15" font-weight="600" letter-spacing="3">PHD  ·  COMPUTER VISION</text>
+    <text x="70" y="158" fill="#FFFFFF" font-size="58" font-weight="700" letter-spacing="-1">Aon Safdar</text>
+    <text x="72" y="200" fill="#D5E4EA" font-size="22" font-weight="400">Customising ViT tokenizers for medical imaging</text>
+    <text x="72" y="232" fill="#8FB1C0" font-size="17">Dublin</text>
+    <g transform="translate(148,216)" fill="none" stroke="#14B8A6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 6 H22"/>
+      <path d="M16 1 L22 6 L16 11"/>
+      <path d="M22 16 H0"/>
+      <path d="M6 11 L0 16 L6 21"/>
+    </g>
+    <text x="180" y="232" fill="#8FB1C0" font-size="17">Thuwal</text>
+  </g>
+
+  <g class="sans" font-size="14" font-weight="600">
+    <rect x="72" y="258" width="78" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="111" y="279" fill="#E6F1F8" text-anchor="middle">UCD</text>
+    <rect x="160" y="258" width="108" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="214" y="279" fill="#E6F1F8" text-anchor="middle">ML-Labs</text>
+    <rect x="278" y="258" width="92" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="324" y="279" fill="#E6F1F8" text-anchor="middle">KAUST</text>
+  </g>
+
+  <!-- Right: image to tokens -->
+  <g transform="translate(820 38)">
+    <rect x="0" y="0" width="420" height="262" rx="16" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text class="mono" x="24" y="28" fill="#8FB1C0" font-size="12">image  →  tokens</text>
+
+    <g transform="translate(28,48)">
+      <g fill="none" stroke="#2A4650" stroke-width="1.2">
+        <rect x="0" y="0" width="36" height="36" rx="5"/>
+        <rect x="42" y="0" width="36" height="36" rx="5"/>
+        <rect x="84" y="0" width="36" height="36" rx="5"/>
+        <rect x="126" y="0" width="36" height="36" rx="5"/>
+        <rect x="0" y="42" width="36" height="36" rx="5"/>
+        <rect x="42" y="42" width="36" height="36" rx="5"/>
+        <rect x="84" y="42" width="36" height="36" rx="5"/>
+        <rect x="126" y="42" width="36" height="36" rx="5"/>
+        <rect x="0" y="84" width="36" height="36" rx="5"/>
+        <rect x="42" y="84" width="36" height="36" rx="5"/>
+        <rect x="84" y="84" width="36" height="36" rx="5"/>
+        <rect x="126" y="84" width="36" height="36" rx="5"/>
+        <rect x="0" y="126" width="36" height="36" rx="5"/>
+        <rect x="42" y="126" width="36" height="36" rx="5"/>
+        <rect x="84" y="126" width="36" height="36" rx="5"/>
+        <rect x="126" y="126" width="36" height="36" rx="5"/>
+      </g>
+      <g fill="#14B8A6">
+        <rect x="42" y="42" width="36" height="36" rx="5" opacity="0.28">
+          <animate attributeName="opacity" values="0.18;0.42;0.18" dur="3.6s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="84" y="0" width="36" height="36" rx="5" opacity="0.22"/>
+        <rect x="0" y="84" width="36" height="36" rx="5" opacity="0.18"/>
+        <rect x="126" y="84" width="36" height="36" rx="5" opacity="0.32">
+          <animate attributeName="opacity" values="0.2;0.46;0.2" dur="4.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="84" y="126" width="36" height="36" rx="5" opacity="0.24"/>
+      </g>
+    </g>
+
+    <g transform="translate(230,58)">
+      <text class="sans" x="0" y="0" fill="#7FE7D8" font-size="13" font-weight="700">two questions</text>
+      <text class="sans" x="0" y="28" fill="#E6F1F8" font-size="14">How should the image</text>
+      <text class="sans" x="0" y="48" fill="#E6F1F8" font-size="14">be tokenized?</text>
+      <text class="sans" x="0" y="84" fill="#E6F1F8" font-size="14">Should attention run</text>
+      <text class="sans" x="0" y="104" fill="#E6F1F8" font-size="14">over space or features?</text>
+      <rect x="0" y="128" width="150" height="3" rx="1.5" fill="#14B8A6">
+        <animate attributeName="width" values="40;150;40" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <text class="mono" x="0" y="156" fill="#8FB1C0" font-size="11">medical scans, not snapshots</text>
+    </g>
+  </g>
+</svg>
