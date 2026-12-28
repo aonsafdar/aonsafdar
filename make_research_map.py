@@ -17,7 +17,7 @@ THEMES = {
 
 CIRCLES = [
     ("TOKENIZATION", "how an image becomes tokens", "#14B8A6", (CX, CY - D), (CX, CY - D - R - 26)),
-    ("MEDICAL IMAGING", "texture across scanners", "#F43F5E", (CX + D, CY), (CX + D + R + 88, CY - 6)),
+    ("APPLICATIONS", "medical, sensing, infrastructure", "#F43F5E", (CX + D, CY), (CX + D + R + 88, CY - 6)),
     ("EFFICIENT ViTs", "compact, channel-primary", "#F59E0B", (CX, CY + D), (CX, CY + D + R + 26)),
     ("SENSING & AGENTS", "new domains, new tools", "#8B5CF6", (CX - D, CY), (CX - D - R - 98, CY - 6)),
 ]
@@ -49,8 +49,8 @@ def build(name):
     HALO = th["bg"]
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="rt rd">',
          '<title id="rt">Where my work sits in computer vision</title>',
-         '<desc id="rd">Four overlapping pillars: tokenization, medical imaging, efficient Vision Transformers, and sensing and agents. '
-         'Projects sit in their intersections, linked by a travelling spark to the PhD core on ViT tokenizers for medical imaging.</desc>',
+         '<desc id="rd">Four overlapping pillars: tokenization, applications, efficient Vision Transformers, and sensing and agents. '
+         'Projects sit in their intersections, linked by a travelling spark to the PhD core on tokenization for vision encoders and ViTs.</desc>',
          '<defs><style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}'
          '.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>',
          f'<radialGradient id="coreglow"><stop offset="0" stop-color="{th["core"]}" stop-opacity="0.35"/>'
@@ -98,14 +98,14 @@ def build(name):
              f'<animate attributeName="r" values="34;46;34" dur="4s" repeatCount="indefinite"/>'
              f'<animate attributeName="stroke-opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>')
     o.append(f'<circle cx="{CX}" cy="{CY}" r="30" fill="{th["node"]}" stroke="url(#spark)" stroke-width="2.5"/>')
-    o.append(t(CX, CY - 1, "PhD", 13, th["text"], 800, ls=0.6))
-    o.append(t(CX, CY + 13, "ViT tokens", 9.5, th["muted"], mono=True))
+    o.append(t(CX, CY - 1, "ViTs", 13, th["text"], 800, ls=0.6))
+    o.append(t(CX, CY + 13, "tokens", 9.5, th["muted"], mono=True))
 
     o.append(t(46, 70, "COMPUTER VISION", 13, th["muted"], 700, "start", ls=2.4))
-    for k, line in enumerate(["How a medical image", "becomes tokens, and", "where the model", "does its attention."]):
+    for k, line in enumerate(["How images become", "tokens for vision", "encoders, and where", "the model attends."]):
         o.append(t(46, 98 + 25 * k, line, 20, th["text"], 700, "start"))
     o.append(t(W - 46, H - 52, "each dot is a project · the spark follows the PhD", 11.5, th["muted"], 400, "end", mono=True))
-    o.append(t(W - 46, H - 34, "the centre: tokenizers for medical imaging", 11.5, th["muted"], 400, "end", mono=True))
+    o.append(t(W - 46, H - 34, "the centre: tokenization for vision encoders", 11.5, th["muted"], 400, "end", mono=True))
     o.append("</svg>")
     return "\n".join(o)
 

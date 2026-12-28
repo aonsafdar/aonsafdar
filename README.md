@@ -1,11 +1,11 @@
 <!-- Cover -->
 <p align="center">
-  <img src="assets/banner.svg" alt="Aon Safdar · PhD Researcher in Computer Vision · Customising ViT tokenizers for medical imaging · Dublin to Thuwal" width="100%"/>
+  <img src="assets/banner.svg" alt="Aon Safdar · PhD Researcher in Computer Vision · Optimizing tokenization and vision encoders for ViTs · Dublin, Ireland" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://aonsafdar.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=780&height=40&lines=Vision+Transformer+tokenization+for+medical+imaging;Axis-decoupled+%26+channel-primary+architectures;From+medical+scans+to+5G+sensing+%26+research+agents;UCD+Ireland+%C2%B7+KAUST+Saudi+Arabia+%C2%B7+CERTH+Greece" alt="Vision Transformer tokenization for medical imaging"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=780&height=40&lines=Optimizing+tokenization+for+vision+encoders;How+images+become+tokens+for+ViTs;Axis-decoupled+%26+channel-primary+architectures;Computer+Vision+%C2%B7+UCD+%C2%B7+Dublin%2C+Ireland" alt="Optimizing tokenization for vision encoders"/>
   </a>
 </p>
 
@@ -24,22 +24,20 @@
 {
   "name": "Aon Safdar",
   "role": "PhD Researcher in Computer Vision",
+  "location": "Dublin, Ireland",
   "affiliations": [
-    "UCD School of Computer Science, ML-Labs cohort 5, Research Ireland",
-    "KAUST, research intern, Integrated Sensing and Communication",
-    "CERTH, Thessaloniki, former research intern",
-    "NUST Islamabad, former teaching faculty and MS programme coordinator"
+    "UCD School of Computer Science · ML-Labs cohort 5, Research Ireland"
   ],
   "supervisors": ["Dr Mohamed Saadeldin", "Dr Shen Wang"],
-  "research": "Customising ViT tokenizers for improved performance in medical imaging",
+  "research": "Optimizing tokenization and vision encoders for Vision Transformers",
   "keywords": [
-    "Vision Transformers", "tokenization", "feature-axis attention",
-    "medical image analysis", "foundation-model transfer", "research agents"
+    "Vision Transformers", "tokenization", "vision encoders",
+    "feature-axis attention", "medical imaging", "remote sensing"
   ],
   "phd": "2023 to 2027, grant 18/CRT/6183",
   "currently": [
-    "KAUST internship on passive cell-side 5G uplink sensing",
-    "PhD work on how a Vision Transformer tokenizes medical images"
+    "PhD work on how images become tokens for vision encoders and ViTs",
+    "Applications in medical imaging, remote sensing, and infrastructure"
   ],
   "service": [
     "Organising Committee Member, METIS Workshop, MICCAI 2026",
@@ -53,8 +51,8 @@
 
 ## 🧭 Research map
 
-Most Vision Transformers were built around natural photos, where object layout carries a lot of the signal. Medical images often lean on texture and feature relations instead.
-My work lives in the **intersections** of four pillars: each dot below is a project, and the spark follows the PhD from early channel-aware models to axis-decoupled backbones, with neighbouring work on ocean colour and research agents.
+I work in computer vision on how images become tokens for vision encoders and Vision Transformers.
+My work lives in the **intersections** of four pillars: each dot below is a project, and the spark follows the PhD from early channel-aware models to axis-decoupled backbones. Medical imaging, remote sensing, and infrastructure are application domains for that tokenizer and encoder work.
 
 <p align="center">
   <picture>
@@ -95,9 +93,9 @@ Earlier papers on model-driven engineering, autonomous vehicle perception, and t
 
 ## 💬 Let's talk about
 
-`ViT tokenization` · `medical image analysis` · `efficient vision backbones` · `5G ISAC` · `language-model research agents`
+`ViT tokenization` · `vision encoders` · `efficient vision backbones` · `medical imaging` · `remote sensing`
 
-> Papers, interactive pages, and contact details also live on [aonsafdar.com](https://aonsafdar.com). Happy to talk about medical imaging, Vision Transformers, or AI agents doing research.
+> Papers, interactive pages, and contact details also live on [aonsafdar.com](https://aonsafdar.com). Happy to talk about tokenization, Vision Transformers, or AI agents doing research.
 
 ---
 
