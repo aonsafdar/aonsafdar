@@ -17,7 +17,7 @@
     </pattern>
     <style>
       .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
     </style>
   </defs>
 
@@ -87,7 +87,8 @@
       <rect x="0" y="128" width="150" height="3" rx="1.5" fill="#14B8A6">
         <animate attributeName="width" values="40;150;40" dur="5s" repeatCount="indefinite"/>
       </rect>
-      <text class="mono" x="0" y="156" fill="#8FB1C0" font-size="11">how images become tokens for ViTs</text>
     </g>
+    <!-- Footer sits under the token grid so a wide monospace fallback still clears the card edge. -->
+    <text class="mono" x="28" y="236" fill="#8FB1C0" font-size="11">tokens first, then attention</text>
   </g>
 </svg>
