@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://aonsafdar.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=780&height=40&lines=Optimizing+tokenization+for+vision+encoders;How+images+become+tokens+for+ViTs;Axis-decoupled+%26+channel-primary+architectures;Computer+Vision+%C2%B7+UCD+%C2%B7+Dublin%2C+Ireland" alt="Optimizing tokenization for vision encoders"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=920&height=40&lines=Optimizing+tokenization+for+vision+encoders;How+images+become+tokens+for+ViTs;Medical+Imaging+Analysis+%26+scientific+vision;Axis-decoupled+%26+channel-primary+architectures;Computer+Vision+%C2%B7+UCD+%C2%B7+Dublin%2C+Ireland" alt="Optimizing tokenization for vision encoders"/>
   </a>
 </p>
 
